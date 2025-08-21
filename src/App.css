@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Lexend";
+}
+.light {
+  background: #f5f5ef;
+}
+.dark {
+  background: #000000;
+}
+.grey {
+  background: #1f2024;
+}

@@ -1,0 +1,28 @@
+.home-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.home-button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+.home-button:hover {
+  transform: scale(1.2);
+}
+
+.home-create {
+  background-color: rgb(232, 15, 26);
+  color: white;
+  font-weight: bold;
+}
+.home-view {
+  background: rgb(42, 15, 246);
+  color: white;
+  font-weight: bold;
+}
