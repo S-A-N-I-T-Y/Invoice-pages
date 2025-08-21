@@ -1,4 +1,4 @@
-import type { Invoice } from "../types/invoiceData";
+// import type { Invoice } from "../types/invoiceData";
 import type { Invoiceprops } from "../types/invoiceData";
 
 const Template = ({

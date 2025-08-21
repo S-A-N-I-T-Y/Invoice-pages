@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Invoice, Item } from "../types/invoiceData";
-import { useTheme } from "../App";
+// import { useTheme } from "../App";
 import "../css/createInvoice.modules.css";
 import Template from "../components/Template";
 import { useNavigate } from "react-router-dom";
